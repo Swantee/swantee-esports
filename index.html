@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#010B1F">
+  <meta name="description" content="Swantee Esports – Play. Compete. Belong. The home of competitive gaming.">
+  <title>Swantee Esports — Play. Compete. Belong.</title>
+  <link rel="preload" href="assets/swantee-esports-logo.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Main page frame keeps the content centered on wide screens. -->
+  <div class="site-shell">
+    <!-- Header contains the brand, primary navigation, and social links. -->
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Swantee Esports homepage">
+        <img src="assets/swantee-esports-logo.webp" alt="Swantee Esports">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#esports">Esports <span class="chevron">⌄</span></a>
+        <a class="nav-link" href="#organization">Organization <span class="chevron">⌄</span></a>
+        <a class="nav-link" href="#about">About</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="social-links" aria-label="Social media">
+          <a href="#social" aria-label="YouTube">▶</a>
+          <a href="#social" aria-label="Discord">◉</a>
+          <a href="#social" aria-label="X">𝕏</a>
+          <a href="#social" aria-label="Instagram">◎</a>
+        </div>
+        <a class="button button-small" href="#contact">Join Us</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero introduces the organization and its primary call to action. -->
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO THE ARENA</p>
+          <h1>SWANTEE<br><span>ESPORTS</span></h1>
+          <h2>Play. Compete. Belong.</h2>
+          <p class="hero-description">The home of competitive gaming.</p>
+          <a class="button" href="#esports">Explore Esports <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-emblem" aria-hidden="true">
+          <div class="emblem-glow"></div>
+          <img src="assets/swantee-esports-logo.webp" alt="">
+        </div>
+        <div class="hero-bottom-line"></div>
+      </section>
+
+      <!-- Placeholder match cards are intended to be replaced with verified data. -->
+      <section class="results-section section-wrap" id="esports">
+        <div class="section-heading">
+          <h2><span class="heading-mark"></span>Latest Esports Results</h2>
+          <a class="text-link" href="#results">View all results <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="results-grid" id="results">
+          <article class="result-card">
+            <div class="result-meta"><span class="game-mark">L</span><div><h3>LEC</h3><p>Spring 2026 · Demo</p></div></div>
+            <div class="result-score"><span class="team-symbol">✦</span><strong>2 – 1</strong><span class="team-symbol orange">✦</span><span class="result-arrow">›</span></div>
+          </article>
+          <article class="result-card">
+            <div class="result-meta"><span class="game-mark">C</span><div><h3>CS2</h3><p>IEM Katowice · Demo</p></div></div>
+            <div class="result-score"><span class="team-symbol shield">◈</span><strong>1 – 2</strong><span class="team-symbol yellow">N</span><span class="result-arrow">›</span></div>
+          </article>
+          <article class="result-card">
+            <div class="result-meta"><span class="game-mark">V</span><div><h3>VALORANT</h3><p>VCT Masters · Demo</p></div></div>
+            <div class="result-score"><span class="team-symbol red">◆</span><strong>2 – 0</strong><span class="team-symbol shield">◈</span><span class="result-arrow">›</span></div>
+          </article>
+        </div>
+        <p class="demo-note">The results above are placeholders and must be replaced with verified results before publishing.</p>
+      </section>
+
+      <!-- Editorial and organization panels form the homepage feature area. -->
+      <section class="feature-grid section-wrap">
+        <article class="take-card" id="about">
+          <div class="arena-art" aria-hidden="true">
+            <div class="arena-light arena-light-one"></div>
+            <div class="arena-light arena-light-two"></div>
+            <div class="trophy">
+              <div class="trophy-cup"><span></span></div>
+              <div class="trophy-stem"></div>
+              <div class="trophy-base"></div>
+            </div>
+            <div class="arena-crowd"></div>
+          </div>
+          <div class="take-copy">
+            <span class="pill">SWANTEE'S TAKE</span>
+            <h2>Worlds Finals –<br>What a series!</h2>
+            <p>An editorial space for thoughts, opinions and stories from the world of competitive gaming.</p>
+            <a class="text-link" href="content/worlds-finals.md">Read more <span aria-hidden="true">→</span></a>
+            <div class="article-meta"><span>▣ &nbsp; Example article</span><span>◉ &nbsp; League of Legends</span></div>
+          </div>
+        </article>
+
+        <article class="organization-card" id="organization">
+          <h2>The Organization</h2>
+          <div class="organization-content">
+            <div class="organization-logo">
+              <img src="assets/swantee-esports-logo.webp" alt="Swantee Esports-logotyp">
+            </div>
+            <div class="organization-copy">
+              <h3>Swantee</h3>
+              <p class="role">Founder &amp; Non-Pro Gamer</p>
+              <p>Play. Compete. Belong. – The home of competitive gaming and esports by Swantee.</p>
+              <a class="button button-outline" href="#contact">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer provides the social links and a final site contact area. -->
+    <footer class="site-footer section-wrap" id="contact">
+      <div>
+        <h2>Follow Swantee Esports</h2>
+        <p>Stay updated with the latest news, matches and more.</p>
+      </div>
+      <div class="footer-socials" id="social" aria-label="Social media">
+        <a href="#" aria-label="YouTube">▶</a>
+        <a href="#" aria-label="Discord">◉</a>
+        <a href="#" aria-label="X">𝕏</a>
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Twitch">▣</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
