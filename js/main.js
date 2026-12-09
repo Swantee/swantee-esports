@@ -20,3 +20,9 @@ if (menuButton && navigation) {
     });
   });
 }
+
+// Initialize the optional analytics layer after provider adapter scripts load.
+// The default configuration is disabled, so this performs no tracking by default.
+if (window.SwanteeAnalytics) {
+  window.SwanteeAnalytics.initialize();
+}
