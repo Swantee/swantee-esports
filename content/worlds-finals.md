@@ -1,15 +1,13 @@
 # Worlds Finals – What a series!
 
-> Exempelartikel – byt ut texten mot din egen publicerade artikel.
+> Example article. Replace this draft with an original, verified Swantee's Take before publication.
 
-Här kan du skriva Swantee's Take som en vanlig Markdown-fil. Artikeln kan lagras lokalt tillsammans med sin bild och publiceras utan att innehållet behöver ligga i en extern tjänst.
+This Markdown file is the source content for the Swantee's Take article page. You can write the article here and publish it alongside the website without using an external content platform.
 
-## Dina tankar
+## Your perspective
 
-Skriv artikeln här. Markdown stöder bland annat rubriker, länkar, listor, citat och bilder.
+Add the article text here. Markdown supports headings, links, lists, blockquotes, and images.
 
-![Beskrivande bildtext](../assets/article-image.webp)
-
-- Lägg artikelns text i en `.md`-fil.
-- Lägg tillhörande bild i `assets` eller i en separat bildmapp.
-- Byt länken i `index.html` när artikeln ska visas.
+- Keep article text in a `.md` file.
+- Store any accompanying image in the `assets` folder or a dedicated image folder.
+- Use a relative image path, and verify that the file exists before publishing.

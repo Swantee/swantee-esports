@@ -28,6 +28,26 @@ body {
   font-family: Inter, Arial, sans-serif;
 }
 a { color: inherit; text-decoration: none; }
+/* Keep keyboard focus clearly visible without changing the visual brand system. */
+:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  transform: translateY(-160%);
+  border: 2px solid var(--cyan);
+  border-radius: 6px;
+  background: var(--dark-navy);
+  color: var(--white);
+  font-weight: 700;
+}
+.skip-link:focus { transform: translateY(0); }
 /* The page shell creates the framed desktop layout. */
 .site-shell {
   width: min(1440px, calc(100% - 48px));
@@ -135,7 +155,7 @@ a { color: inherit; text-decoration: none; }
   font-weight: 900;
 }
 .hero h1 span { color: #168de5; }
-.hero h2 { margin: 20px 0 6px; font-size: clamp(20px, 2.4vw, 31px); letter-spacing: -.03em; }
+.hero-tagline { margin: 20px 0 6px; color: var(--white); font-size: clamp(20px, 2.4vw, 31px); font-weight: 700; letter-spacing: -.03em; }
 .hero-description { margin: 0 0 20px; color: var(--ice-silver); font-size: 17px; }
 .hero-emblem { display: flex; justify-content: center; align-items: center; min-width: 0; }
 .hero-emblem img { width: min(100%, 390px); max-height: 330px; object-fit: contain; filter: drop-shadow(0 0 26px rgba(0, 136, 255, .48)); }
@@ -245,7 +265,7 @@ a { color: inherit; text-decoration: none; }
   .hero { min-height:unset; grid-template-columns:1fr .68fr; gap:4px; padding:44px 20px 42px; }
   .eyebrow { font-size:8px; letter-spacing:.14em; }
   .hero h1 { font-size:clamp(42px, 11vw, 64px); }
-  .hero h2 { margin-top:15px; font-size:18px; }
+  .hero-tagline { margin-top:15px; font-size:18px; }
   .hero-description { font-size:12px; line-height:1.4; }
   .hero .button { min-height:38px; padding:0 15px; font-size:12px; }
   .hero-emblem img { width:125%; max-width:none; transform:translateX(5%); }
@@ -287,3 +307,51 @@ a { color: inherit; text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; }
 }
+
+/* Unconnected social profiles are shown as labels, not misleading links. */
+.social-links .social-placeholder,
+.footer-socials .social-placeholder {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 24px;
+  color: var(--ice-silver);
+  font-size: 20px;
+  font-weight: 800;
+  opacity: .7;
+  cursor: default;
+}
+.footer-socials .social-placeholder { width: 27px; height: 27px; font-size: 24px; }
+.organization-copy .organization-tag {
+  margin: 0 0 4px;
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+/* Article page uses the same visual system as the homepage. */
+.article-shell { min-height: calc(100vh - 48px); }
+.article-header { justify-content: space-between; }
+.article-main { max-width: 900px; margin: 0 auto; padding-top: 48px; padding-bottom: 56px; }
+.article-content { color: var(--ice-silver); font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.article-content h1,
+.article-content h2,
+.article-content h3 { color: var(--white); line-height: 1.2; }
+.article-content h1 { font-size: clamp(30px, 5vw, 46px); }
+.article-content h2 { margin-top: 36px; font-size: 26px; }
+.article-content h3 { margin-top: 28px; font-size: 20px; }
+.article-content blockquote { margin: 24px 0; padding: 12px 20px; border-left: 3px solid var(--cyan); background: rgba(5,31,82,.45); color: var(--white); }
+.article-content ul { padding-left: 24px; }
+.article-content a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+.article-back { margin-top: 40px; }
+
+@media (max-width: 600px) {
+  .article-main { padding-top: 32px; padding-bottom: 40px; }
+  .article-content { font-size: 15px; }
+}
+
+.article-content img { display: block; max-width: 100%; height: auto; margin: 24px auto; border: 1px solid var(--line); border-radius: 12px; }
+.results-empty { grid-column: 1 / -1; min-height: 82px; display: flex; flex-direction: column; justify-content: center; gap: 5px; }
+.results-empty h3 { margin: 0; color: var(--white); font-size: 15px; }
+.results-empty p { margin: 0; color: var(--ice-blue); font-size: 12px; }
