@@ -18,6 +18,8 @@ Opening `index.html` directly can display the homepage, but the Swantee's Take p
 
 Upload the complete project folder to any static web host, including GitHub Pages, Codeberg Pages, Cloudflare Pages or a conventional web server. Keep the relative directory structure intact. No build step or server-side component is required.
 
+The empty `.nojekyll` file in the project root must stay in place. It stops GitHub Pages from processing the site with Jekyll, which would otherwise convert the Markdown posts (they start with a front matter block) into HTML files and make them impossible to load. Other hosts ignore this file.
+
 ## Project structure
 
 - `index.html` — homepage structure and content
