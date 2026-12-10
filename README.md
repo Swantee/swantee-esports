@@ -37,6 +37,7 @@ The empty `.nojekyll` file in the project root must stay in place. It stops GitH
 - `tools/build_index.py` — generates `content/takes.json` from the posts
 - `assets/swantee-esports-logo.webp` — supplied Swantee Esports logo
 - `assets/favicon.ico`, `assets/favicon-32.png`, `assets/favicon-180.png` — favicons
+- `assets/fonts/` — self-hosted Inter and Barlow Condensed fonts (SIL Open Font License), with license texts
 
 ## Publish a Swantee's Take post
 
