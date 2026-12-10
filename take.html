@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#010B1F">
+  <meta name="description" content="Swantee's Take – thoughts, opinions and stories from the world of competitive gaming.">
+  <title>Swantee's Take — Swantee Esports</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Analytics configuration and provider-neutral interface; disabled by default. -->
+  <script src="js/analytics-config.js" defer></script>
+  <script src="js/analytics.js" defer></script>
+  <!-- Optional provider adapters can be loaded here before main.js. -->
+  <script src="js/main.js" defer></script>
+  <script src="js/take.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <!-- Main page frame keeps the content centered on wide screens. -->
+  <div class="site-shell">
+    <!-- Header mirrors the homepage; section links point back to index.html. -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Swantee Esports homepage">
+        <img src="assets/swantee-esports-logo.webp" alt="Swantee Esports" width="1254" height="1254">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#esports">Esports</a>
+        <a class="nav-link" href="index.html#organization">Organization</a>
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link active" href="take.html" aria-current="page">Swantee's Take</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="social-links" role="group" aria-label="Social media profiles">
+          <span class="social-placeholder" role="img" aria-label="YouTube profile not connected" title="YouTube profile not connected">▶</span>
+          <span class="social-placeholder" role="img" aria-label="Discord invite not connected" title="Discord invite not connected">◉</span>
+          <span class="social-placeholder" role="img" aria-label="X profile not connected" title="X profile not connected">𝕏</span>
+          <span class="social-placeholder" role="img" aria-label="Instagram profile not connected" title="Instagram profile not connected">◎</span>
+        </div>
+        <a class="button button-small" href="#contact">Join Us</a>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- Page introduction. -->
+      <section class="page-intro section-wrap">
+        <p class="eyebrow">EDITORIAL</p>
+        <h1>Swantee's Take</h1>
+        <p>An editorial space for thoughts, opinions and stories from the world of competitive gaming.</p>
+      </section>
+
+      <!-- Post cards are rendered by js/take.js from content/takes.json. -->
+      <section class="section-wrap articles-section" aria-labelledby="posts-heading">
+        <div class="section-heading">
+          <h2 id="posts-heading"><span class="heading-mark"></span>Latest Posts</h2>
+        </div>
+        <div class="articles-grid" id="take-list" aria-live="polite">
+          <p class="articles-message">Loading posts…</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer matches the homepage and is the target of the "Join Us" button. -->
+    <footer class="site-footer section-wrap" id="contact">
+      <div>
+        <h2>Follow Swantee Esports</h2>
+        <p>Stay updated with the latest news, matches and more.</p>
+      </div>
+      <div class="footer-socials" id="social" role="group" aria-label="Social media profiles">
+        <span class="social-placeholder" role="img" aria-label="YouTube profile not connected" title="YouTube profile not connected">▶</span>
+        <span class="social-placeholder" role="img" aria-label="Discord invite not connected" title="Discord invite not connected">◉</span>
+        <span class="social-placeholder" role="img" aria-label="X profile not connected" title="X profile not connected">𝕏</span>
+        <span class="social-placeholder" role="img" aria-label="Instagram profile not connected" title="Instagram profile not connected">◎</span>
+        <span class="social-placeholder" role="img" aria-label="Twitch profile not connected" title="Twitch profile not connected">▣</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -4,7 +4,7 @@ A responsive, static esports and gaming website built with plain HTML, CSS and J
 
 ## Run locally
 
-Use a local static server to test the complete website, including the Markdown article loaded with `fetch`:
+Use a local static server to test the complete website, including the Markdown posts loaded with `fetch`:
 
 ```bash
 python -m http.server 8000
@@ -12,7 +12,7 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-Opening `index.html` directly can display the homepage, but the article page requires a local HTTP server because browsers restrict local-file `fetch` requests.
+Opening `index.html` directly can display the homepage, but the Swantee's Take pages require a local HTTP server because browsers restrict local-file `fetch` requests.
 
 ## Deploy
 
@@ -21,21 +21,48 @@ Upload the complete project folder to any static web host, including GitHub Page
 ## Project structure
 
 - `index.html` — homepage structure and content
-- `article.html` — Swantee's Take article page
+- `take.html` — Swantee's Take overview page (list of posts)
+- `article.html` — shows one post, chosen with `article.html?a=<post-name>`
 - `css/style.css` — brand colors, layout, responsive styling and focus states
 - `js/main.js` — mobile navigation and analytics initialization
-- `js/article.js` — safe rendering of the supported Markdown subset
+- `js/take.js` — renders the post cards on the overview page
+- `js/article.js` — reads a post's front matter and safely renders the supported Markdown subset
 - `js/analytics-config.js` — centralized analytics configuration; disabled by default
 - `js/analytics.js` — provider-neutral analytics interface
+- `content/take/*.md` — one Markdown file per Swantee's Take post
+- `content/takes.json` — generated post list (do not edit by hand)
+- `assets/take/` — images for posts
+- `tools/build_index.py` — generates `content/takes.json` from the posts
 - `assets/swantee-esports-logo.webp` — supplied Swantee Esports logo
-- `assets/favicon.ico` — multi-resolution browser favicon
-- `assets/favicon-32.png` — 32-pixel PNG favicon
-- `assets/favicon-180.png` — 180-pixel touch icon
-- `content/worlds-finals.md` — example Markdown article source
+- `assets/favicon.ico`, `assets/favicon-32.png`, `assets/favicon-180.png` — favicons
+
+## Publish a Swantee's Take post
+
+1. Add a Markdown file to `content/take/`. The file name becomes the post address and may use only lowercase letters, digits and hyphens, for example `my-first-post.md`.
+2. Add the image to `assets/take/` (WebP, PNG, JPEG, AVIF or SVG).
+3. Start the Markdown file with a front matter block:
+
+   ```
+   ---
+   title: My first post
+   date: 2026-12-10
+   game: League of Legends
+   summary: One or two sentences shown on the post card.
+   image: my-first-post.webp
+   alt: Short description of the image
+   ---
+   ```
+
+   Only `title` is required. `date` (YYYY-MM-DD), `game`, `summary`, `image`, `alt` and `label` are optional. `image` is a file name inside `assets/take/`, without a folder.
+4. Write the post text below the block using Markdown (headings, links, lists, blockquotes, bold, italics and images).
+5. Run `python tools/build_index.py` from the project root. It validates the posts and updates `content/takes.json`. It stops with a clear message if a file name, date or image is wrong, and then writes nothing.
+6. Commit and upload everything. The post appears on `take.html` and at `article.html?a=<post-name>`.
+
+Python 3 is needed only for step 5, and only on the computer where the content is prepared. The website itself stays fully static.
 
 ## Content before publication
 
-1. Replace the example Swantee's Take article with original, reviewed editorial content.
+1. Replace the example Swantee's Take post (`content/take/worlds-finals.md`) with original, reviewed editorial content.
 2. Replace social profile placeholders only when the official profile URLs are available.
 3. Publish match results only after they have been independently verified.
 4. Review the organization description and contact information before launch.
