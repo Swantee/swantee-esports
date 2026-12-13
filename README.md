@@ -55,3 +55,21 @@ A provider adapter should implement `initialize(options)` and may implement
 depend on analytics being available. Provider integrations must follow the site's
 privacy requirements and must not introduce tracking, cookies, fingerprinting,
 or external requests unless explicitly approved and configured.
+
+
+## Local fonts
+
+The site uses locally hosted font files only; it does not request fonts from Google Fonts
+or another external font CDN.
+
+- **Orbitron** — display headlines and section titles.
+- **Rajdhani** — navigation and compact interface headings.
+- **Inter** — body copy and general interface text.
+
+Font files are stored in `assets/fonts/` in WOFF2 format. The corresponding
+`Orbitron-OFL.txt`, `Rajdhani-OFL.txt`, and `Inter-OFL.txt` files contain the
+SIL Open Font License 1.1 terms for each family. Keep these license files when
+redistributing the website.
+
+The CSS declarations are in `css/style.css`. All font URLs are relative to that
+stylesheet, so the site remains portable across static hosting providers.

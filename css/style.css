@@ -1,3 +1,61 @@
+/* Locally hosted fonts: no external font services are required. */
+@font-face {
+  font-family: "Orbitron";
+  src: url("../assets/fonts/orbitron-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../assets/fonts/rajdhani-300.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../assets/fonts/rajdhani-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../assets/fonts/rajdhani-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../assets/fonts/rajdhani-600.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../assets/fonts/rajdhani-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-italic-variable.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 /* Brand palette: these values match the approved Swantee Esports colors. */
 :root {
   --black: #000000;
@@ -25,7 +83,7 @@ body {
     radial-gradient(ellipse at 82% 15%, rgba(3, 39, 111, .55), transparent 34rem),
     linear-gradient(135deg, #000 0%, var(--dark-navy) 55%, #000 100%);
   color: var(--white);
-  font-family: Inter, Arial, sans-serif;
+  font-family: "Inter", Arial, sans-serif;
 }
 a { color: inherit; text-decoration: none; }
 /* The page shell creates the framed desktop layout. */
@@ -127,7 +185,7 @@ a { color: inherit; text-decoration: none; }
 .eyebrow { margin: 0 0 12px; color: var(--ice-blue); letter-spacing: .22em; font-size: 10px; font-weight: 800; }
 .hero h1 {
   margin: 0;
-  font-family: "Barlow Condensed", Impact, sans-serif;
+  font-family: "Orbitron", sans-serif;
   font-size: clamp(58px, 7vw, 94px);
   line-height: .82;
   letter-spacing: -.025em;
@@ -286,4 +344,20 @@ a { color: inherit; text-decoration: none; }
 /* Respect users who have requested reduced motion in their operating system. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; }
+}
+
+
+/* Display typography uses Orbitron; compact interface headings use Rajdhani. */
+.primary-nav,
+.nav-link,
+.hero h2,
+.result-meta h3,
+.organization-copy h3 {
+  font-family: "Rajdhani", sans-serif;
+}
+.section-heading h2,
+.take-copy h2,
+.organization-card h2,
+.site-footer h2 {
+  font-family: "Orbitron", sans-serif;
 }
